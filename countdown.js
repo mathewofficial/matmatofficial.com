@@ -4,7 +4,7 @@ const DB_URL = "";
 const DB_KEY = "";
 
 const app = document.getElementById("app");
-const short = location.pathname.match(/^\/share\/([A-Za-z0-9]{7})\/?$/);
+const short = location.pathname.match(/\/share\/([A-Za-z0-9]{7})\/?$/);
 
 function el(tag, text, className) {
   const node = document.createElement(tag);
@@ -45,7 +45,7 @@ function showCountdown(title, ends) {
       () => prompt("Copy this link:", location.href)
     );
   const another = el("a", "Make your own");
-  another.href = "/countdown/";
+  another.href = "countdown/";
   app.replaceChildren(el("h1", title), el("p", end.toLocaleString()), clock, share, another);
 
   function tick() {
@@ -64,7 +64,7 @@ function showCountdown(title, ends) {
 
 function message(text) {
   const home = el("a", "Make a countdown");
-  home.href = "/countdown/";
+  home.href = "countdown/";
   app.replaceChildren(el("h1", text), home);
 }
 
@@ -77,12 +77,12 @@ function showForm() {
     const ends = new Date(form.elements.ends.value);
     const error = document.getElementById("error");
     if (!title || !(ends > Date.now())) return (error.textContent = "Add a name and a date in the future.");
-    if (!DB_URL) return location.assign("/share/?" + pack(title, ends.toISOString()));
+    if (!DB_URL) return location.assign("share/?" + pack(title, ends.toISOString()));
     form.querySelector("button").disabled = true;
     try {
       const id = newId();
       await db("countdowns", { id, title, ends: ends.toISOString() });
-      location.assign(`/share/${id}`);
+      location.assign(`share/${id}`);
     } catch {
       error.textContent = "Couldn't save it. Try again.";
       form.querySelector("button").disabled = false;

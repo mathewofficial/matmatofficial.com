@@ -4,11 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Countdown | MatMatOfficial</title>
-  <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="/countdown.css">
+  <script>
+    // Works both on a domain and in a subfolder like name.github.io/repo/
+    document.write('<base href="' + location.pathname.replace(/(countdown|share)(\/.*)?$/, "") + '">');
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="countdown.css">
 </head>
 <body>
-  <header><a class="logo" href="/">MatMatOfficial</a></header>
+  <header><a class="logo" href="./">MatMatOfficial</a></header>
   <main id="app">
     <h1>Make a countdown</h1>
     <form id="create" hidden>
@@ -20,6 +24,6 @@
     </form>
     <p id="error" role="alert"></p>
   </main>
-  <script src="/countdown.js"></script>
+  <script src="countdown.js"></script>
 </body>
 </html>

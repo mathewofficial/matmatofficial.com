@@ -1,7 +1,4 @@
-// Short links need a free Supabase database (see countdown/setup.sql).
-// Paste your project URL and publishable key here. Never paste the secret key.
-const DB_URL = "";
-const DB_KEY = "";
+// Database settings are in config.js (setup: countdown/setup.sql).
 
 const app = document.getElementById("app");
 const short = location.pathname.match(/\/share\/([A-Za-z0-9]{7})\/?$/);

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR code maker | MatMatOfficial</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../countdown.css">
+  <link rel="stylesheet" href="../tools.css">
+</head>
+<body>
+  <header><a class="logo" href="../">MatMatOfficial</a></header>
+  <main id="app">
+    <h1>QR code maker</h1>
+    <form id="create" class="panel">
+      <label for="text">Link or text</label>
+      <input id="text" maxlength="800" placeholder="https://example.com" required autocapitalize="none">
+      <button>Make QR code</button>
+    </form>
+    <p id="error" role="alert"></p>
+    <div id="output" hidden>
+      <canvas id="code" aria-label="Your QR code"></canvas>
+      <a id="download" download="qr-code.png">Download picture</a>
+    </div>
+  </main>
+  <script src="../vendor/qrcode.js"></script>
+  <script src="qr.js"></script>
+</body>
+</html>

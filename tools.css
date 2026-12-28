@@ -1,0 +1,11 @@
+.panel{display:grid;gap:12px;max-width:360px;margin:24px auto;text-align:left}
+.panel[hidden],#output[hidden]{display:none}
+#app textarea{font:inherit;padding:10px 14px;border-radius:10px;border:2px solid var(--card);background:var(--card);color:var(--text);resize:vertical}
+#code{width:min(100%,300px);height:auto;border-radius:14px;margin-top:12px}
+.card-box{background:var(--card);border:2px solid var(--accent);border-radius:20px;padding:32px 20px;max-width:460px;margin:0 auto 20px;overflow-wrap:anywhere;white-space:pre-line}
+.cake{font-size:4rem}
+.confetti{position:fixed;top:-12px;width:9px;height:14px;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+#app .option{display:block;width:100%;margin-top:10px;background:linear-gradient(90deg,#34406e var(--fill,0%),var(--card) var(--fill,0%));color:var(--text);border-color:var(--card);text-align:left}
+.results{max-width:420px;margin:20px auto}
+@media (prefers-reduced-motion:reduce){.confetti{display:none}}

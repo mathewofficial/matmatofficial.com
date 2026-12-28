@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday card | MatMatOfficial</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../countdown.css">
+  <link rel="stylesheet" href="../tools.css">
+</head>
+<body>
+  <header><a class="logo" href="../">MatMatOfficial</a></header>
+  <main id="app">
+    <h1>Birthday card maker</h1>
+    <form id="create" class="panel" hidden>
+      <label for="name">Who is it for?</label>
+      <input id="name" maxlength="40" required>
+      <label for="msg">Message</label>
+      <textarea id="msg" maxlength="300" rows="4" placeholder="Have an amazing day!"></textarea>
+      <label for="from">From</label>
+      <input id="from" maxlength="40">
+      <button>Make card</button>
+    </form>
+  </main>
+  <script src="birthday.js"></script>
+</body>
+</html>

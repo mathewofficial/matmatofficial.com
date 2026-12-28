@@ -3,18 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Countdown | MatMatOfficial</title>
+  <title>Page not found | MatMatOfficial</title>
   <script>
-    // Works both on a domain and in a subfolder like name.github.io/repo/
-    document.write('<base href="' + location.pathname.replace(/(countdown|share)(\/.*)?$/, "") + '">');
+    // Unknown addresses can be any depth, so always load files from the site's root.
+    var root = location.hostname.endsWith("github.io") ? "/" + location.pathname.split("/")[1] + "/" : "/";
+    document.write('<base href="' + root + '">');
   </script>
   <link rel="stylesheet" href="style.css?v=2">
-  <link rel="stylesheet" href="countdown.css?v=2">
+  <link rel="stylesheet" href="countdown.css?v=3">
 </head>
 <body>
   <header><a class="logo" href="./">MatMatOfficial</a></header>
-  <main id="app"><p>Loading…</p></main>
+  <main id="app">
+    <div id="notfound" class="lost">
+      <h1>404</h1>
+      <p>Oops, this page doesn't exist.</p>
+      <a class="home" href="./">Go to the homepage</a>
+    </div>
+  </main>
   <script src="config.js"></script>
-  <script src="countdown.js"></script>
+  <script src="countdown.js?v=2"></script>
 </body>
 </html>

@@ -96,6 +96,6 @@ if (short) {
   showCountdown(query.get("t"), Number(query.get("d")));
 } else if (document.getElementById("create")) {
   showForm();
-} else {
+} else if (!document.getElementById("notfound")) {
   message("Page not found.");
 }

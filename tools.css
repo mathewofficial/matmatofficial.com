@@ -6,6 +6,4 @@
 .cake{font-size:4rem}
 .confetti{position:fixed;top:-12px;width:9px;height:14px;pointer-events:none;animation:fall linear forwards}
 @keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
-#app .option{display:block;width:100%;margin-top:10px;background:linear-gradient(90deg,#34406e var(--fill,0%),var(--card) var(--fill,0%));color:var(--text);border-color:var(--card);text-align:left}
-.results{max-width:420px;margin:20px auto}
 @media (prefers-reduced-motion:reduce){.confetti{display:none}}

@@ -1,0 +1,12 @@
+#app{text-align:center;padding-block:50px}
+#app h1{color:var(--accent);overflow-wrap:anywhere}
+#app p{color:var(--muted)}
+#create{display:grid;gap:12px;max-width:360px;margin:24px auto;text-align:left}
+#create[hidden]{display:none}
+#app input,#app button{font:inherit;padding:10px 14px;border-radius:10px;border:2px solid var(--card);background:var(--card);color:var(--text);color-scheme:dark}
+#app button{background:var(--accent);border-color:var(--accent);color:#0f1220;font-weight:700;cursor:pointer}
+.clock{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:28px 0;font-size:1.4rem}
+.clock div{background:var(--card);border-radius:14px;padding:14px;min-width:74px}
+.clock b{display:block;font-size:2rem}
+.clock span{color:var(--muted);font-size:.85rem}
+#app a{display:block;margin-top:18px;color:var(--accent)}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World clock | MatMatOfficial</title>
+  <link rel="stylesheet" href="../style.css?v=2">
+  <link rel="stylesheet" href="clock.css">
+</head>
+<body>
+  <header><a class="logo" href="../">MatMatOfficial</a></header>
+  <main>
+    <h1>World clock</h1>
+    <form id="add">
+      <input id="zone" list="zones" placeholder="Search a city, e.g. Tokyo" aria-label="City" autocomplete="off">
+      <datalist id="zones"></datalist>
+      <button>Add</button>
+    </form>
+    <p id="error" role="alert"></p>
+    <ul id="clocks"></ul>
+  </main>
+  <script src="clock.js"></script>
+</body>
+</html>
